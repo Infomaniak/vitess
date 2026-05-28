@@ -91,7 +91,7 @@
     "npm": "^9.6.3",
     "postcss": "^8.4.6",
     "prettier": "^2.2.1",
-    "protobufjs-cli": "^1.1.1",
+    "protobufjs-cli": "^1.2.1",
     "serve": "^14.2.0",
     "stylelint": "^14.4.0",
     "stylelint-config-prettier": "^9.0.3",
