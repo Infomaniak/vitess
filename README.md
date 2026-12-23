@@ -5,7 +5,7 @@
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/1724/badge)](https://bestpractices.coreinfrastructure.org/projects/1724)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/vitessio/vitess/badge)](https://scorecard.dev/viewer/?uri=github.com/vitessio/vitess)
 
-# Vitess 
+# Vitesss 
 
 Vitess is a cloud-native horizontally-scalable distributed database system that is built around MySQL.
 Vitess can achieve unlimited scaling through generalized sharding.
